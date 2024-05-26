@@ -1,7 +1,4 @@
-- Minimize RPC calls for finalized blocks, maybe query finalized block at import time, and only update if asked to?
-- Don't fail on >5000 calls within the same Multicall in the same block.
-- Add testing for caching behavior of `multicall.Call.__call__`. Make sure to delete cached data after testing.
-- Make robust to RPC call timeouts and failures on the node provider's end
+## TODO
 - Add pythonic data types to database in addition to (perhaps instead of?) the raw bytes response
 - Cache.py and Call.py circular import issue
 - Make sure the same variables have the same names across methods
@@ -17,5 +14,14 @@
 - Maybe some kind of lock that prevents writing to the DB without going through official means. 
 - Add testing for other chains
 - Add testing for blocks before multicall contracts where deployed. 
+- Minimize RPC calls for finalized blocks, maybe query finalized block at import time, and only update if asked to?
+- Add testing for caching behavior of `multicall.Call.__call__`. Make sure to delete cached data after testing.
+
+***
+
+## Done
+- Don't fail on >5000 calls within the same Multicall in the same block.
+- Make robust to RPC call timeouts and failures on the node provider's end
+
 
 
